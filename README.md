@@ -132,9 +132,9 @@ https://github.com/user-attachments/assets/397d30c3-280a-4758-90a8-94ebc73689e4
 
 ### [3️⃣ Sprint 3 - Backlog](/docs/project/Sprints/Sprint%203/Sprint_3.md)
 
+https://github.com/user-attachments/assets/abddb019-e5f4-40a7-9c0a-aa375de6b5ef
 
-
-### [Youtube video]
+### [Youtube video](https://youtu.be/F1TX8XDnyWQ)
 
 [→ Back to top]((#IAzimute))
 
